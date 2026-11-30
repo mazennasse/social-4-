@@ -1,0 +1,1 @@
+export {default as notificationcontroller} from "./notification.controller"

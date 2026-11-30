@@ -1,0 +1,1 @@
+export {default as commentcontroller} from "./comment.controller"
